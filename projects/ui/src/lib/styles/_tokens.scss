@@ -1,0 +1,50 @@
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+
+  --accent: 217.2 91.2% 59.8%;
+  --accent-foreground: 210 40% 98%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 222.2 84% 4.9%;
+  /* Cor do anel de foco */
+--spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  /* Raio da Borda */
+  --radius: 0.5rem;
+  --radius: 0.5rem;
+    --radius-lg: 1rem; // Adicionando um raio maior
+  /* Variavel principal para bordas */
+
+  /* Tipografia */
+  --font-family: 'Inter', sans-serif;
+}
+
+/* Você pode adicionar um tema escuro facilmente */
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+
+  --card: 222.2 84% 4.9%;
+  --card-foreground: 210 40% 98%;
+
+  /* ... outras variáveis para o tema escuro */
+}
+
+/* Helper para usar as cores com HSL */
+@function hsl-var($var) {
+  @return hsl(var(#{$var}));
+}

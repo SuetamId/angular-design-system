@@ -1,0 +1,11 @@
+<div class="demo-block">
+  <h4 class="demo-title" *ngIf="title">{{ title }}</h4>
+
+  <div class="demo-preview">
+    <ng-content></ng-content>
+  </div>
+
+  <div class="demo-code">
+    <pre><code>{{ code }}</code></pre>
+  </div>
+</div>

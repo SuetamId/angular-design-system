@@ -1,0 +1,27 @@
+<div class="component-page">
+  <header class="page-header">
+    <h1>Card</h1>
+    <p>Um container de conteúdo com elevação e seções distintas.</p>
+  </header>
+
+<app-demo-block [code]="simpleCardCode" title="Card Básico">
+  <ui-card>
+    Este é o conteúdo dentro de um card básico.
+  </ui-card>
+</app-demo-block>
+
+<app-demo-block [code]="fullCardCode" title="Card com Header e Footer">
+  <ui-card style="width: 450px;">
+    <div class="ui-card-header" header>
+      <h3 class="ui-card-title">Título do Card</h3>
+      <p class="ui-card-description">Descrição que explica o propósito deste card.</p>
+    </div>
+
+    <p>O conteúdo principal do card fica aqui, com mais detalhes e informações.</p>
+
+    <div class="ui-card-footer" footer>
+      <ui-button variant="ghost">Cancelar</ui-button>
+      <ui-button variant="primary">Confirmar</ui-button>
+    </div>
+  </ui-card>
+</app-demo-block>

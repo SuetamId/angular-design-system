@@ -1,0 +1,43 @@
+@import '../../styles/tokens';
+@import '../../styles/mixins';
+
+.ui-card {
+  background-color: hsl(var(--card));
+    color: hsl(var(--card-foreground));
+      border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+
+}
+
+.ui-card-header {
+  padding: 1.5rem;
+  padding-bottom: 0;
+}
+
+.ui-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  margin: 0;
+  font-size: 12px;
+}
+
+.ui-card-description {
+  color: hsl(var(--muted-foreground));
+  margin-top: 0.25rem;
+}
+
+.ui-card-content {
+
+}
+
+.ui-card-footer {
+  padding-top: 0;
+  border-top: 1px solid hsl-var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
